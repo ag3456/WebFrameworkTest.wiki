@@ -3,4 +3,8 @@ Ensure you have the latest Python
 ## 2.
 Download the latest [Django software](https://www.djangoproject.com/download/). 
 ## 3. 
+Go to the directory where you will have have the files. 
+## 4.
 In your Linux Terminal, type: ```django-admin startproject mysite```
+Replace "mysite" with the name of the site your are building. In my case, the name of my site is "bucsp" which stands for [Boston University Center for Space Physics](http://www.bu.edu/csp/people/new-faculty/). I will then continue on to explain to you what each folder represents and make it hopefully easier for you to build one in an afternoon. 
+
